@@ -1,0 +1,12 @@
+$kind: collection
+description: |-
+  Phụ trách: Nam
+
+  Kiểm thử API quản lý đơn hàng:
+
+  - Tạo đơn hàng
+      
+  - Lấy danh sách đơn hàng
+      
+  - Cập nhật trạng thái đơn hàng
+order: 3000

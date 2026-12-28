@@ -1,0 +1,19 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/products
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Cam Valencia\",\r
+
+    \    \"price_per_kg\": 55000,\r
+
+    \    \"origin\": \"Tây Ban Nha\",\r
+
+    \    \"description\": \"Cam Valencia mọng nước, thơm và ngọt dịu.\",\r
+
+    \    \"image_url\": \"https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=600&q=85\"\r
+
+    }"
+order: 1000

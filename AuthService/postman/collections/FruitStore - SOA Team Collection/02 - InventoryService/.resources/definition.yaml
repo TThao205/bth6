@@ -1,0 +1,12 @@
+$kind: collection
+description: |-
+  Phụ trách: Thư
+
+  Kiểm thử API quản lý kho:
+
+  - Tạo lô hàng
+      
+  - Lấy danh sách lô hàng
+      
+  - Xem tổng số lượng tồn kho
+order: 2000

@@ -1,0 +1,26 @@
+$kind: collection
+description: |-
+  POSTMAN COLLECTION - FRUITSTORE SOA PROJECT
+
+  Collection dùng để kiểm thử các API của hệ thống  
+  quản lý cửa hàng trái cây FruitStore.
+
+  Bao gồm 4 Services:
+
+  1. ProductService: Quản lý sản phẩm trái cây.
+      
+  2. InventoryService: Quản lý lô hàng và tồn kho.
+      
+  3. OrderService: Quản lý đơn hàng.
+      
+  4. UserService: Quản lý tài khoản và xác thực người dùng.
+      
+
+  Các thành viên bổ sung API Request vào đúng thư mục  
+  khi hoàn thành chức năng của Service mình phụ trách.
+variables:
+  product_service_url: ""
+  inventory_service_url: ""
+  order_service_url: ""
+  user_service_url: ""
+  token: ""

@@ -1,0 +1,16 @@
+$kind: collection
+description: |-
+  Phụ trách: Sương
+
+  Kiểm thử API quản lý sản phẩm:
+
+  - Lấy danh sách trái cây
+      
+  - Thêm trái cây
+      
+  - Cập nhật trái cây
+      
+  - Xóa trái cây
+      
+  - Tìm kiếm trái cây
+order: 1000
